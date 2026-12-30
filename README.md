@@ -7,6 +7,8 @@
   <img src="https://stats.facal.dev/api/board?cards=hero%3Bstats%3Bclock%2Cradar%3Btech%3Bdna%3Bactivity%3Bpunchcard%3Bmomentum&theme=mono" alt="GitHub profile" width="860">
 </picture>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=FaKL-Code&theme=0)](https://git-wrapped.com/profiles/FaKL-Code)
+
 
 <sub>
 <a href="https://facal.dev">facal.dev</a>
